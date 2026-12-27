@@ -20,3 +20,4 @@ for (const e of book.lines) {
   const li = el("li", "l"), text = el("span", "", fill({ got: W.lineGot, said: W.lineSaid, carry: W.lineCarry }[e.kind], e));
   text.append(el("span", "q", e.quote)); li.append(el("i", `dot ${e.kind}`), text); $("lines").append(li);
 }
+document.documentElement.classList.add("ready");
